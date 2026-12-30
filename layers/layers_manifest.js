@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"Penggunaan_Lahan_0818cad5_8ba5_49dd_9d60_f82b7bc3809b","permalink":"001","dataHash":"sha256:7f781e31fde979524bfbd16696c20832d53475ced1b569c17a509ccc8485bd38","pbfHash":null,"pbfOptions":null,"outputKey":"PenggunaanLahan_1"}]};
